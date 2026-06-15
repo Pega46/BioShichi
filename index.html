@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioShichi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">Práctica de escritura</p>
+      <h1>BioShichi</h1>
+      <p>Test de escritura de Biología Molecular y Microbiología</p>
+    </header>
+
+    <section class="progress-grid" aria-label="Progreso del test">
+      <div>
+        <span>Pregunta</span>
+        <strong><span id="current-question">0</span>/<span id="total-questions">0</span></strong>
+      </div>
+      <div>
+        <span>Aciertos</span>
+        <strong id="correct-count">0</strong>
+      </div>
+      <div>
+        <span>Errores</span>
+        <strong id="wrong-count">0</strong>
+      </div>
+    </section>
+
+    <section id="question-card" class="card" aria-live="polite">
+      <div class="question-meta">
+        <span id="topic"></span>
+        <span id="question-number"></span>
+      </div>
+
+      <h2 id="question-text">Cargando preguntas...</h2>
+
+      <label for="answer-input">Tu respuesta</label>
+      <input
+        id="answer-input"
+        type="text"
+        autocomplete="off"
+        placeholder="Escribe tu respuesta aquí"
+      >
+
+      <div class="actions">
+        <button id="check-button" type="button">Comprobar</button>
+        <button id="next-button" class="secondary hidden" type="button">Siguiente</button>
+      </div>
+
+      <div id="feedback" class="feedback hidden"></div>
+    </section>
+
+    <section id="final-screen" class="card final hidden" aria-live="polite">
+      <p class="eyebrow">Resultado final</p>
+      <h2>Test completado</h2>
+
+      <div class="result-grid">
+        <div>
+          <span>Aciertos</span>
+          <strong id="final-correct">0</strong>
+        </div>
+        <div>
+          <span>Errores</span>
+          <strong id="final-wrong">0</strong>
+        </div>
+        <div>
+          <span>Porcentaje</span>
+          <strong id="final-percent">0%</strong>
+        </div>
+      </div>
+
+      <p id="final-message" class="final-message"></p>
+      <button id="restart-button" type="button">Reiniciar test</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

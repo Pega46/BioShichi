@@ -1,0 +1,493 @@
+[
+  {
+    "id": 1,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué técnica térmica de laboratorio se utiliza para la amplificación de secuencias de ADN?",
+    "respuesta": "PCR",
+    "alternativas_validas": [
+      "reaccion en cadena de la polimerasa",
+      "reacción en cadena de la polimerasa",
+      "pcr"
+    ]
+  },
+  {
+    "id": 2,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué tipo de enzima es capaz de detectar y cortar secuencias de ADN específicas?",
+    "respuesta": "Enzima de restricción",
+    "alternativas_validas": [
+      "enzimas de restriccion",
+      "enzimas de restricción",
+      "enzima de restriccion",
+      "endonucleasa de restriccion",
+      "endonucleasas de restriccion"
+    ]
+  },
+  {
+    "id": 3,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Mediante qué tipo de enlaces no covalentes se emparejan la adenina y la timina?",
+    "respuesta": "Puentes de hidrógeno",
+    "alternativas_validas": [
+      "puentes de hidrogeno",
+      "enlaces de hidrogeno",
+      "enlaces de hidrógeno",
+      "puente de hidrogeno",
+      "puente de hidrógeno"
+    ]
+  },
+  {
+    "id": 4,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Cómo se denomina al proceso por el cual se realiza una copia de una cadena de ADN en una molécula de ARN?",
+    "respuesta": "Transcripción",
+    "alternativas_validas": [
+      "transcripcion",
+      "transcripción"
+    ]
+  },
+  {
+    "id": 5,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Cómo se llama el complejo de ADN y proteínas que induce el superenrollamiento y compacta el cromosoma bacteriano?",
+    "respuesta": "Nucleoide",
+    "alternativas_validas": [
+      "nucleoide",
+      "nucleoide bacteriano"
+    ]
+  },
+  {
+    "id": 6,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué proteínas básicas ricas en lisina y arginina forman el octámero central de un nucleosoma eucariota?",
+    "respuesta": "Histonas",
+    "alternativas_validas": [
+      "histonas",
+      "proteinas histonas",
+      "proteínas histonas"
+    ]
+  },
+  {
+    "id": 7,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué tipo de cromatina es transcripcionalmente inactiva, supercondensada y fuertemente teñida?",
+    "respuesta": "Heterocromatina",
+    "alternativas_validas": [
+      "heterocromatina"
+    ]
+  },
+  {
+    "id": 8,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué modificación covalente en el ADN eucariota, generalmente en la citosina, se utiliza para silenciar genes?",
+    "respuesta": "Metilación",
+    "alternativas_validas": [
+      "metilacion",
+      "metilación",
+      "metilacion del adn",
+      "metilación del adn",
+      "metilacion de citosina",
+      "metilación de citosina"
+    ]
+  },
+  {
+    "id": 9,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Cuál es el nombre genérico y la abreviatura del sitio donde se transcribe la primera base (+1) de un gen?",
+    "respuesta": "Sitio de inicio (TSS)",
+    "alternativas_validas": [
+      "sitio de inicio",
+      "tss",
+      "sitio de inicio tss",
+      "sitio de inicio de la transcripcion",
+      "sitio de inicio de la transcripción",
+      "transcription start site"
+    ]
+  },
+  {
+    "id": 10,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué factor bacteriano contiene un bucle de bloqueo y reconoce al promotor antes de la elongación?",
+    "respuesta": "Factor sigma",
+    "alternativas_validas": [
+      "factor sigma",
+      "sigma",
+      "factor σ",
+      "σ"
+    ]
+  },
+  {
+    "id": 11,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué proteína clave es indispensable para que las ARN polimerasas eucariotas inicien la transcripción en la caja TATA?",
+    "respuesta": "TBP (TATA Binding Protein)",
+    "alternativas_validas": [
+      "tbp",
+      "tata binding protein",
+      "proteina de union a tata",
+      "proteína de unión a tata",
+      "proteina tbp",
+      "proteína tbp"
+    ]
+  },
+  {
+    "id": 12,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué moléculas pequeñas pueden unirse a las proteínas reguladoras y cambiar su conformación?",
+    "respuesta": "Efectores alostéricos",
+    "alternativas_validas": [
+      "efectores alostericos",
+      "efectores alostéricos",
+      "efector alosterico",
+      "efector alostérico"
+    ]
+  },
+  {
+    "id": 13,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Cómo se denominan las secuencias eucariotas lejanas al promotor que regulan positivamente la transcripción?",
+    "respuesta": "Potenciadores (Enhancers)",
+    "alternativas_validas": [
+      "potenciadores",
+      "enhancers",
+      "potenciador",
+      "enhancer"
+    ]
+  },
+  {
+    "id": 14,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué nucleótido modificado se añade al extremo 5' del pre-ARNm para protegerlo y reanudar la elongación?",
+    "respuesta": "Caperuza de guanosina (Cap 5')",
+    "alternativas_validas": [
+      "caperuza de guanosina",
+      "cap 5",
+      "cap 5'",
+      "caperuza 5",
+      "caperuza 5'",
+      "cap de guanosina",
+      "7 metilguanosina",
+      "7-metilguanosina",
+      "m7g"
+    ]
+  },
+  {
+    "id": 15,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué complejo de ribonucleoproteínas se encarga de realizar el splicing o eliminación de intrones?",
+    "respuesta": "Espliceosoma",
+    "alternativas_validas": [
+      "espliceosoma",
+      "spliceosoma",
+      "spliceosome"
+    ]
+  },
+  {
+    "id": 16,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué secuencia de aproximadamente 200 adeninas se agrega al extremo 3' del ARNm maduro?",
+    "respuesta": "Cola de poli-A",
+    "alternativas_validas": [
+      "cola de poli a",
+      "cola poli a",
+      "poli a",
+      "cola de polia",
+      "cola polia",
+      "poly a",
+      "poly-a tail"
+    ]
+  },
+  {
+    "id": 17,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué inmensa máquina macromolecular, compuesta de ARNr y proteínas, es responsable de la traducción?",
+    "respuesta": "Ribosoma",
+    "alternativas_validas": [
+      "ribosoma",
+      "ribosomas"
+    ]
+  },
+  {
+    "id": 18,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué codón específico indica habitualmente el inicio de la cadena polipeptídica y codifica la metionina?",
+    "respuesta": "AUG",
+    "alternativas_validas": [
+      "aug",
+      "codon aug",
+      "codón aug"
+    ]
+  },
+  {
+    "id": 19,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué secuencia consenso bacteriana (AGGAGGU) guía al ribosoma hacia el codón de inicio?",
+    "respuesta": "Shine-Dalgarno",
+    "alternativas_validas": [
+      "shine dalgarno",
+      "shine-dalgarno",
+      "secuencia shine dalgarno",
+      "secuencia de shine dalgarno"
+    ]
+  },
+  {
+    "id": 20,
+    "tema": "Temas 1-7: Biología Molecular, Cromosomas, Transcripción y Traducción",
+    "pregunta": "¿Qué molécula lee el ARNm y entrega el aminoácido específico durante la traducción?",
+    "respuesta": "ARNt (ARN de transferencia)",
+    "alternativas_validas": [
+      "arnt",
+      "arn de transferencia",
+      "trna",
+      "rna de transferencia",
+      "arn transferente"
+    ]
+  },
+  {
+    "id": 21,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué tipo de estrés abiótico sufren los microorganismos ante la falta prolongada de agua o humedad?",
+    "respuesta": "Sequía",
+    "alternativas_validas": [
+      "sequia",
+      "sequía",
+      "estres por sequia",
+      "estrés por sequía",
+      "desecacion",
+      "desecación"
+    ]
+  },
+  {
+    "id": 22,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué metabolitos, como la apigenina, aumentan la captación de nitrógeno atrayendo bacterias beneficiosas?",
+    "respuesta": "Flavonas",
+    "alternativas_validas": [
+      "flavonas",
+      "flavona"
+    ]
+  },
+  {
+    "id": 23,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué coumarina aumenta la captación de hierro como respuesta al estrés celular?",
+    "respuesta": "Fraxetina",
+    "alternativas_validas": [
+      "fraxetina",
+      "fraxetin"
+    ]
+  },
+  {
+    "id": 24,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué derivados terpenoides aumentan la captación de fósforo atrayendo hongos micorrícicos?",
+    "respuesta": "Estrigolactonas",
+    "alternativas_validas": [
+      "estrigolactonas",
+      "strigolactonas",
+      "strigolactones",
+      "estrigolactona"
+    ]
+  },
+  {
+    "id": 25,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué alcaloides se sintetizan para repeler hongos patógenos ante el estrés?",
+    "respuesta": "Indolglucosinolato",
+    "alternativas_validas": [
+      "indolglucosinolato",
+      "indol glucosinolato",
+      "indolglucosinolatos",
+      "indol glucosinolatos"
+    ]
+  },
+  {
+    "id": 26,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué tipo de estrés térmico, seguido comúnmente de un ciclo de descongelación, daña a los microorganismos?",
+    "respuesta": "Congelación",
+    "alternativas_validas": [
+      "congelacion",
+      "congelación",
+      "estres por congelacion",
+      "estrés por congelación",
+      "congelacion descongelacion",
+      "congelación descongelación"
+    ]
+  },
+  {
+    "id": 27,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué sistema de destrucción proteica se usa en las levaduras como respuesta principal al estrés celular?",
+    "respuesta": "Sistema de ubiquitinación",
+    "alternativas_validas": [
+      "sistema de ubiquitinacion",
+      "sistema de ubiquitinación",
+      "ubiquitinacion",
+      "ubiquitinación",
+      "sistema ubiquitina proteasoma",
+      "ubiquitina proteasoma"
+    ]
+  },
+  {
+    "id": 28,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Cómo se denomina a los organismos extremófilos adaptados a sobrevivir en niveles altísimos de salinidad?",
+    "respuesta": "Halófilos",
+    "alternativas_validas": [
+      "halofilos",
+      "halófilos",
+      "halofilo",
+      "halófilo"
+    ]
+  },
+  {
+    "id": 29,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué proteínas sensibles a la luz utilizan los organismos halófilos, aplicadas también en optogenética?",
+    "respuesta": "Halorodopsinas (Rodopsinas)",
+    "alternativas_validas": [
+      "halorodopsinas",
+      "halorodopsina",
+      "rodopsinas",
+      "rodopsina"
+    ]
+  },
+  {
+    "id": 30,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué toxinas o compuestos de defensa son producidos específicamente por los halófilos?",
+    "respuesta": "Halocinas",
+    "alternativas_validas": [
+      "halocinas",
+      "halocina"
+    ]
+  },
+  {
+    "id": 31,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué tipo de organismos están biológicamente adaptados a prosperar a altísimas temperaturas?",
+    "respuesta": "Termófilos",
+    "alternativas_validas": [
+      "termofilos",
+      "termófilos",
+      "termofilo",
+      "termófilo"
+    ]
+  },
+  {
+    "id": 32,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué enzima termotolerante es crucial para soportar el superenrollamiento del ADN a altas temperaturas?",
+    "respuesta": "Topoisomerasa tipo I",
+    "alternativas_validas": [
+      "topoisomerasa tipo i",
+      "topoisomerasa i",
+      "topoisomerasa tipo 1",
+      "topoisomerasa 1"
+    ]
+  },
+  {
+    "id": 33,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Cómo se llama a los extremófilos que viven de manera óptima a muy bajas temperaturas?",
+    "respuesta": "Psicrófilos",
+    "alternativas_validas": [
+      "psicrofilos",
+      "psicrófilos",
+      "psicrofilo",
+      "psicrófilo"
+    ]
+  },
+  {
+    "id": 34,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué bacteria psicrófila es conocida por promover la formación de cristales de hielo?",
+    "respuesta": "Pseudomonas syringae",
+    "alternativas_validas": [
+      "pseudomonas syringae",
+      "p. syringae",
+      "ps syringae"
+    ]
+  },
+  {
+    "id": 35,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué nombre reciben los microorganismos adaptados a sobrevivir en presiones extremas, como en el fondo oceánico?",
+    "respuesta": "Piezófilos (Barófilos)",
+    "alternativas_validas": [
+      "piezofilos",
+      "piezófilos",
+      "barofilos",
+      "barófilos",
+      "piezofilo",
+      "piezófilo",
+      "barofilo",
+      "barófilo"
+    ]
+  },
+  {
+    "id": 36,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué microorganismos extremos están adaptados a vivir en un rango de pH extremadamente bajo?",
+    "respuesta": "Acidófilos",
+    "alternativas_validas": [
+      "acidofilos",
+      "acidófilos",
+      "acidofilo",
+      "acidófilo"
+    ]
+  },
+  {
+    "id": 37,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿En qué proceso biotecnológico minero destacan los microorganismos acidófilos?",
+    "respuesta": "Biolixiviación",
+    "alternativas_validas": [
+      "biolixiviacion",
+      "biolixiviación",
+      "bio lixiviacion",
+      "bio lixiviación"
+    ]
+  },
+  {
+    "id": 38,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué organismos extremófilos prefieren ambientes con un pH básico o muy alto?",
+    "respuesta": "Alcalófilos",
+    "alternativas_validas": [
+      "alcalofilos",
+      "alcalófilos",
+      "alcalofilo",
+      "alcalófilo"
+    ]
+  },
+  {
+    "id": 39,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué proteínas transportadoras de membrana son la principal adaptación de los microorganismos alcalófilos?",
+    "respuesta": "Transportadoras Na+/H+",
+    "alternativas_validas": [
+      "transportadoras na+/h+",
+      "transportadores na+/h+",
+      "transportadoras sodio proton",
+      "transportadoras sodio protón",
+      "antiportadores na h",
+      "antiportadores na+/h+",
+      "bomba na h",
+      "bomba na+/h+"
+    ]
+  },
+  {
+    "id": 40,
+    "tema": "Temas 12 y 13: Microorganismos ante el estrés y ambientes extremos",
+    "pregunta": "¿Qué técnica ómica permite estudiar el conjunto de genes, genomas completos, directamente de muestras en ambientes extremos?",
+    "respuesta": "Metagenómica",
+    "alternativas_validas": [
+      "metagenomica",
+      "metagenómica",
+      "metagenomica ambiental",
+      "metagenómica ambiental"
+    ]
+  }
+]
